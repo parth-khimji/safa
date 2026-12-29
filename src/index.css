@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --color-alabaster: #faf7f2;
+  --color-espresso: #2c1e16;
+  --color-terracotta: #b86b4b;
+  --color-terracotta-dark: #9a5539;
+  --color-sand: #e6ddd0;
+  --color-cream: #f3ece3;
+  --font-display: "Playfair Display", "Times New Roman", serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-arabic: "IBM Plex Sans Arabic", "Inter", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+  background: #faf7f2;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #faf7f2;
+  color: #2c1e16;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+html[lang="ar"] body,
+html[lang="ar"] .font-display,
+html[lang="ar"] .font-sans {
+  font-family: var(--font-arabic);
+}
+
+html[lang="ar"] .font-display {
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+::selection {
+  background: #b86b4b;
+  color: #faf7f2;
+}
+
+.menu-grid {
+  animation: fade-up 0.35s ease;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.toast-enter {
+  animation: toast-in 0.28s ease;
+}
+
+.drawer-panel {
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .menu-grid,
+  .toast-enter,
+  .drawer-panel {
+    animation: none;
+    transition: none;
+  }
+}
