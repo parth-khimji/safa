@@ -1,0 +1,453 @@
+{
+  "brand": {
+    "name": {
+      "en": "Safa Coffee Roasters",
+      "ar": "صفا لمحامص القهوة"
+    },
+    "short": {
+      "en": "Safa",
+      "ar": "صفا"
+    },
+    "tagline": {
+      "en": "Al Qurum · Muscat",
+      "ar": "القرم · مسقط"
+    }
+  },
+  "contact": {
+    "whatsapp": "96899310073",
+    "address": {
+      "en": "Al Qurum, Way 2314, Muscat, Oman",
+      "ar": "القرم، السكة 2314، مسقط، عُمان"
+    },
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Al+Qurum+Way+2314+Muscat+Oman",
+    "crNumber": "1234567",
+    "ecommerceLicense": "EC-2026-0142"
+  },
+  "hours": [
+    {
+      "id": "daily",
+      "label": { "en": "Daily", "ar": "يومياً" },
+      "value": { "en": "7:00 AM – 11:30 PM", "ar": "7:00 ص – 11:30 م" }
+    },
+    {
+      "id": "friday",
+      "label": { "en": "Friday", "ar": "الجمعة" },
+      "value": { "en": "8:00 AM – 12:00 AM", "ar": "8:00 ص – 12:00 ص" }
+    }
+  ],
+  "images": {
+    "hero": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=2000&q=80",
+    "catering": "https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1400&q=80",
+    "location": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1400&q=80"
+  },
+  "categories": [
+    { "id": "all", "label": { "en": "All", "ar": "الكل" } },
+    { "id": "espresso", "label": { "en": "Espresso Bar", "ar": "بار الإسبريسو" } },
+    { "id": "cold", "label": { "en": "Cold Brew & Signatures", "ar": "كولد برو والتوقيعات" } },
+    { "id": "pastries", "label": { "en": "Artisan Pastries", "ar": "معجنات حرفية" } },
+    { "id": "boxes", "label": { "en": "Coffee Boxes", "ar": "صناديق القهوة" } }
+  ],
+  "tags": {
+    "singleOrigin": { "en": "Single Origin", "ar": "أصل واحد" },
+    "iced": { "en": "Iced", "ar": "مثلج" },
+    "bestSeller": { "en": "Best Seller", "ar": "الأكثر طلباً" },
+    "signature": { "en": "Signature", "ar": "توقيع الصفا" },
+    "classic": { "en": "Classic", "ar": "كلاسيكي" },
+    "freshBake": { "en": "Fresh Bake", "ar": "مخبوز طازج" },
+    "forSharing": { "en": "For Sharing", "ar": "للمشاركة" }
+  },
+  "menu": [
+    {
+      "id": "espresso",
+      "category": "espresso",
+      "priceBaisa": 1200,
+      "tags": ["classic"],
+      "name": { "en": "Espresso", "ar": "إسبريسو" },
+      "description": {
+        "en": "A short, syrupy shot from our weekly Muscat roast.",
+        "ar": "جرعة قصيرة كثيفة من تحميصنا الأسبوعي في مسقط."
+      },
+      "image": "/menu/espresso.jpg"
+    },
+    {
+      "id": "cortado",
+      "category": "espresso",
+      "priceBaisa": 1650,
+      "tags": ["classic"],
+      "name": { "en": "Cortado", "ar": "كورتادو" },
+      "description": {
+        "en": "Equal parts espresso and warm milk, served small and balanced.",
+        "ar": "إسبريسو وحليب دافئ بنسب متساوية، في كوب صغير ومتوازن."
+      },
+      "image": "/menu/cortado.jpg"
+    },
+    {
+      "id": "flat-white",
+      "category": "espresso",
+      "priceBaisa": 1950,
+      "tags": ["classic"],
+      "name": { "en": "Flat White", "ar": "فلات وايت" },
+      "description": {
+        "en": "Double ristretto with silky microfoam and a cocoa finish.",
+        "ar": "ريستريتو مزدوج مع رغوة حريرية ولمسة كاكاو خفيفة."
+      },
+      "image": "/menu/flat-white.jpg"
+    },
+    {
+      "id": "spanish-latte",
+      "category": "espresso",
+      "priceBaisa": 2400,
+      "tags": ["bestSeller"],
+      "name": { "en": "Spanish Latte", "ar": "سبانش لاتيه" },
+      "description": {
+        "en": "Espresso, steamed milk, and condensed milk for a soft, sweet cup.",
+        "ar": "إسبريسو وحليب مبخّر وحليب مكثف لكوب ناعم وحلو."
+      },
+      "image": "/menu/spanish-latte.jpg"
+    },
+    {
+      "id": "cardamom-latte",
+      "category": "espresso",
+      "priceBaisa": 2150,
+      "tags": ["signature"],
+      "name": { "en": "Cardamom Latte", "ar": "لاتيه هيل" },
+      "description": {
+        "en": "House espresso with lightly crushed green cardamom and warm milk.",
+        "ar": "إسبريسو البيت مع هيل أخضر مطحون بخفة وحليب دافئ."
+      },
+      "image": "/menu/cardamom-latte.jpg"
+    },
+    {
+      "id": "v60",
+      "category": "espresso",
+      "priceBaisa": 2200,
+      "tags": ["singleOrigin"],
+      "name": { "en": "V60 Pour Over", "ar": "في 60 للتقطير" },
+      "description": {
+        "en": "Hand-poured single origin, brewed to order with a clean, floral cup.",
+        "ar": "تقطير يدوي لأصل واحد يُحضَّر عند الطلب بكوب نظيف وزهري."
+      },
+      "image": "/menu/v60.jpg"
+    },
+    {
+      "id": "classic-cold-brew",
+      "category": "cold",
+      "priceBaisa": 2100,
+      "tags": ["iced"],
+      "name": { "en": "Classic Cold Brew", "ar": "كولد برو كلاسيكي" },
+      "description": {
+        "en": "Eighteen-hour steep, served over ice with a chocolate finish.",
+        "ar": "نقع لمدة ثماني عشرة ساعة، يُقدَّم على الثلج بنهاية شوكولاتة."
+      },
+      "image": "/menu/classic-cold-brew.jpg"
+    },
+    {
+      "id": "halwa-cold-brew",
+      "category": "cold",
+      "priceBaisa": 2600,
+      "tags": ["bestSeller", "iced"],
+      "name": { "en": "Halwa Cold Brew", "ar": "كولد برو بالحلوى العُمانية" },
+      "description": {
+        "en": "Cold brew shaken with Omani halwa, rose, and a touch of saffron.",
+        "ar": "كولد برو يُخفق مع الحلوى العُمانية والورد ولمسة زعفران."
+      },
+      "image": "/menu/halwa-cold-brew.jpg"
+    },
+    {
+      "id": "iced-spanish-latte",
+      "category": "cold",
+      "priceBaisa": 2500,
+      "tags": ["iced", "bestSeller"],
+      "name": { "en": "Iced Spanish Latte", "ar": "سبانش لاتيه مثلج" },
+      "description": {
+        "en": "The Muscat favourite, poured cold over ice with condensed milk.",
+        "ar": "المفضّل في مسقط، يُسكب بارداً على الثلج مع الحليب المكثف."
+      },
+      "image": "/menu/iced-spanish-latte.jpg"
+    },
+    {
+      "id": "date-caramel-cold-brew",
+      "category": "cold",
+      "priceBaisa": 2450,
+      "tags": ["iced", "signature"],
+      "name": { "en": "Date Caramel Cold Brew", "ar": "كولد برو بكراميل التمر" },
+      "description": {
+        "en": "Slow-steeped coffee with date caramel and a pinch of sea salt.",
+        "ar": "قهوة منقوعة ببطء مع كراميل التمر ورشة ملح بحري."
+      },
+      "image": "/menu/date-caramel-cold-brew.jpg"
+    },
+    {
+      "id": "saffron-iced-latte",
+      "category": "cold",
+      "priceBaisa": 2750,
+      "tags": ["signature", "iced"],
+      "name": { "en": "Iced Saffron Latte", "ar": "لاتيه زعفران مثلج" },
+      "description": {
+        "en": "Espresso, cold milk, and saffron syrup with a golden finish.",
+        "ar": "إسبريسو وحليب بارد وشراب زعفران بلون ذهبي."
+      },
+      "image": "/menu/saffron-iced-latte.jpg"
+    },
+    {
+      "id": "butter-croissant",
+      "category": "pastries",
+      "priceBaisa": 1250,
+      "tags": ["freshBake"],
+      "name": { "en": "Butter Croissant", "ar": "كرواسون بالزبدة" },
+      "description": {
+        "en": "Laminated overnight and baked each morning in Al Qurum.",
+        "ar": "يُرقَّق طوال الليل ويُخبز كل صباح في القرم."
+      },
+      "image": "/menu/butter-croissant.jpg"
+    },
+    {
+      "id": "pistachio-croissant",
+      "category": "pastries",
+      "priceBaisa": 1950,
+      "tags": ["bestSeller", "freshBake"],
+      "name": { "en": "Pistachio Croissant", "ar": "كرواسون بالفستق" },
+      "description": {
+        "en": "Filled with pistachio cream and finished with crushed nuts.",
+        "ar": "محشو بكريمة الفستق ومزيّن بالمكسرات المطحونة."
+      },
+      "image": "/menu/pistachio-croissant.jpg"
+    },
+    {
+      "id": "cardamom-brioche",
+      "category": "pastries",
+      "priceBaisa": 1600,
+      "tags": ["freshBake", "signature"],
+      "name": { "en": "Cardamom Brioche", "ar": "بريوش بالهيل" },
+      "description": {
+        "en": "Soft brioche knotted with cardamom sugar and orange zest.",
+        "ar": "بريوش طري معقود بسكر الهيل وبرش البرتقال."
+      },
+      "image": "/menu/cardamom-brioche.jpg"
+    },
+    {
+      "id": "almond-croissant",
+      "category": "pastries",
+      "priceBaisa": 1700,
+      "tags": ["freshBake"],
+      "name": { "en": "Almond Croissant", "ar": "كرواسون باللوز" },
+      "description": {
+        "en": "Twice-baked with almond frangipane and toasted flakes.",
+        "ar": "مخبوز مرتين مع فرانجيبان اللوز ورقائق محمّصة."
+      },
+      "image": "/menu/almond-croissant.jpg"
+    },
+    {
+      "id": "date-tahini-cookie",
+      "category": "pastries",
+      "priceBaisa": 950,
+      "tags": ["freshBake"],
+      "name": { "en": "Date & Tahini Cookie", "ar": "كوكيز التمر والطحينة" },
+      "description": {
+        "en": "Chewy cookie with Omani dates, tahini, and a little sea salt.",
+        "ar": "كوكيز طري بالتمر العُماني والطحينة وقليل من الملح البحري."
+      },
+      "image": "/menu/date-tahini-cookie.jpg"
+    },
+    {
+      "id": "gathering-box",
+      "category": "boxes",
+      "priceBaisa": 7500,
+      "tags": ["forSharing", "bestSeller"],
+      "name": { "en": "Gathering Coffee Box – 1L", "ar": "صندوق قهوة التجمعات – 1 لتر" },
+      "description": {
+        "en": "One litre of filter coffee with cups, for six to eight guests.",
+        "ar": "لتر من قهوة الفلتر مع الأكواب، يكفي ستة إلى ثمانية ضيوف."
+      },
+      "image": "/menu/gathering-box.jpg"
+    },
+    {
+      "id": "office-box",
+      "category": "boxes",
+      "priceBaisa": 12000,
+      "tags": ["forSharing"],
+      "name": { "en": "Office Espresso Box – 12 cups", "ar": "صندوق إسبريسو للمكتب – 12 كوب" },
+      "description": {
+        "en": "Twelve milk drinks packed for the office, ready to pour.",
+        "ar": "اثنا عشر مشروباً بالحليب مجهّزة للمكتب وجاهزة للتقديم."
+      },
+      "image": "/menu/office-box.jpg"
+    },
+    {
+      "id": "pastry-box",
+      "category": "boxes",
+      "priceBaisa": 9500,
+      "tags": ["forSharing", "freshBake"],
+      "name": { "en": "Pastry Gathering Box", "ar": "صندوق معجنات التجمعات" },
+      "description": {
+        "en": "A mixed box of morning bakes for the table.",
+        "ar": "صندوق مشكّل من مخبوزات الصباح للمائدة."
+      },
+      "image": "/menu/pastry-box.jpg"
+    }
+  ],
+  "ui": {
+    "en": {
+      "navMenu": "Menu",
+      "navCatering": "Catering",
+      "navLocation": "Location",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu",
+      "languageToggle": "EN | عربي",
+      "switchToArabic": "Switch to Arabic",
+      "switchToEnglish": "Switch to English",
+      "cart": "Cart",
+      "openCart": "Open order cart",
+      "heroEyebrow": "Al Qurum · Muscat",
+      "heroTitle": "Small-Batch Specialty Coffee in the Heart of Muscat",
+      "heroSubtitle": "Daily fresh bakes and carefully roasted coffee, served from our café in Al Qurum.",
+      "exploreMenu": "Explore Menu",
+      "orderWhatsApp": "Order on WhatsApp",
+      "menuEyebrow": "The counter",
+      "menuTitle": "Digital Menu",
+      "menuLead": "Espresso, signatures, and morning bakes. Prices in Omani rials.",
+      "addToOrder": "Add to Order",
+      "addedToast": "Added to your order",
+      "cartTitle": "Your order",
+      "cartEmpty": "Your cart is empty. Add a drink or a pastry to begin.",
+      "quantity": "Quantity",
+      "increase": "Increase quantity",
+      "decrease": "Decrease quantity",
+      "remove": "Remove",
+      "subtotal": "Subtotal",
+      "fulfillment": "Fulfillment",
+      "pickup": "Pick-up (Al Qurum)",
+      "delivery": "Delivery (Muscat)",
+      "noteLabel": "Optional note or time",
+      "notePlaceholder": "Less sweet, picking up in 15 mins",
+      "sendWhatsApp": "Send Order via WhatsApp",
+      "closeCart": "Close cart",
+      "cateringEyebrow": "Gatherings",
+      "cateringTitle": "Office Coffee Boxes & Event Catering in Muscat",
+      "cateringBody": "Filter coffee, espresso boxes, and morning pastries packed for meetings, majlis gatherings, and events across Muscat.",
+      "cateringCta": "Enquire on WhatsApp",
+      "locationEyebrow": "Visit",
+      "locationTitle": "Al Qurum, Muscat",
+      "locationLead": "Find us on Way 2314, a short walk from the Qurum corniche.",
+      "mapLabel": "Map placeholder",
+      "getDirections": "Get Directions",
+      "hoursTitle": "Opening Hours",
+      "footerCr": "Commercial Registration (CR) No.",
+      "footerLicense": "E-Commerce License No.",
+      "terms": "Terms & Return Policy",
+      "privacy": "Privacy Policy",
+      "credit": "Concept Demo by Credencetek",
+      "close": "Close",
+      "whatsappGreeting": "Hello Safa Coffee Roasters, I would like to place an order.",
+      "whatsappCatering": "Hello, I would like to inquire about office coffee boxes and event catering in Muscat.",
+      "orderHeader": "Safa Coffee Roasters — Order",
+      "orderFulfillment": "Fulfillment",
+      "orderNote": "Note",
+      "orderTotal": "Total",
+      "pageTitle": "Safa Coffee Roasters · Muscat",
+      "pageDescription": "Safa Coffee Roasters — small-batch specialty coffee and daily bakes in Al Qurum, Muscat."
+    },
+    "ar": {
+      "navMenu": "القائمة",
+      "navCatering": "التموين",
+      "navLocation": "الموقع",
+      "openMenu": "فتح القائمة",
+      "closeMenu": "إغلاق القائمة",
+      "languageToggle": "EN | عربي",
+      "switchToArabic": "التبديل إلى العربية",
+      "switchToEnglish": "التبديل إلى الإنجليزية",
+      "cart": "السلة",
+      "openCart": "فتح سلة الطلب",
+      "heroEyebrow": "القرم · مسقط",
+      "heroTitle": "قهوة مختصة محمصة بعناية في قلب مسقط",
+      "heroSubtitle": "مخبوزات طازجة يومياً وقهوة محمصة بعناية، من مقهانا في القرم.",
+      "exploreMenu": "استكشف القائمة",
+      "orderWhatsApp": "اطلب عبر واتساب",
+      "menuEyebrow": "البار",
+      "menuTitle": "القائمة الرقمية",
+      "menuLead": "إسبريسو وتوقيعات ومخبوزات الصباح. الأسعار بالريال العُماني.",
+      "addToOrder": "أضف للطلب",
+      "addedToast": "أُضيف إلى طلبك",
+      "cartTitle": "طلبك",
+      "cartEmpty": "سلتك فارغة. أضف مشروباً أو مخبوزات للبدء.",
+      "quantity": "الكمية",
+      "increase": "زيادة الكمية",
+      "decrease": "إنقاص الكمية",
+      "remove": "إزالة",
+      "subtotal": "المجموع الفرعي",
+      "fulfillment": "طريقة الاستلام",
+      "pickup": "استلام (القرم)",
+      "delivery": "توصيل (مسقط)",
+      "noteLabel": "ملاحظة أو وقت اختياري",
+      "notePlaceholder": "أقل حلاوة، الاستلام خلال 15 دقيقة",
+      "sendWhatsApp": "أرسل الطلب عبر واتساب",
+      "closeCart": "إغلاق السلة",
+      "cateringEyebrow": "التجمعات",
+      "cateringTitle": "صناديق قهوة للمكاتب وتموين الفعاليات في مسقط",
+      "cateringBody": "قهوة فلتر وصناديق إسبريسو ومعجنات الصباح مجهّزة للاجتماعات والمجالس والفعاليات في أنحاء مسقط.",
+      "cateringCta": "استفسر عبر واتساب",
+      "locationEyebrow": "الزيارة",
+      "locationTitle": "القرم، مسقط",
+      "locationLead": "تجدوننا في السكة 2314، على مسافة قصيرة من كورنيش القرم.",
+      "mapLabel": "خريطة توضيحية",
+      "getDirections": "احصل على الاتجاهات",
+      "hoursTitle": "ساعات العمل",
+      "footerCr": "رقم السجل التجاري",
+      "footerLicense": "رقم ترخيص التجارة الإلكترونية",
+      "terms": "الشروط وسياسة الإرجاع",
+      "privacy": "سياسة الخصوصية",
+      "credit": "عرض تجريبي من Credencetek",
+      "close": "إغلاق",
+      "whatsappGreeting": "مرحباً صفا لمحامص القهوة، أود تقديم طلب.",
+      "whatsappCatering": "مرحباً، أود الاستفسار عن صناديق قهوة المكاتب وتموين الفعاليات في مسقط.",
+      "orderHeader": "صفا لمحامص القهوة — طلب",
+      "orderFulfillment": "طريقة الاستلام",
+      "orderNote": "ملاحظة",
+      "orderTotal": "الإجمالي",
+      "pageTitle": "صفا لمحامص القهوة · مسقط",
+      "pageDescription": "صفا لمحامص القهوة — قهوة مختصة محمصة بعناية ومخبوزات يومية في القرم، مسقط."
+    }
+  },
+  "policies": {
+    "terms": {
+      "title": {
+        "en": "Terms & Return Policy",
+        "ar": "الشروط وسياسة الإرجاع"
+      },
+      "body": {
+        "en": [
+          "This concept site shows how Safa Coffee Roasters would take café orders in Muscat. Orders placed through WhatsApp are confirmed by the café before preparation.",
+          "Pick-up orders are prepared for collection at Al Qurum, Way 2314. Delivery is available within Muscat and may carry a separate fee confirmed in chat.",
+          "Because drinks and fresh bakes are prepared to order, returns are accepted only when an item is incorrect or not of the quality promised. Contact the café on WhatsApp within two hours of collection or delivery.",
+          "Prices are shown in Omani rials to three decimal places. The café may update availability during service."
+        ],
+        "ar": [
+          "يعرض هذا الموقع التجريبي كيف يمكن لصفا لمحامص القهوة استقبال طلبات المقهى في مسقط. تُؤكَّد الطلبات عبر واتساب قبل التحضير.",
+          "تُجهَّز طلبات الاستلام من القرم، السكة 2314. التوصيل متاح داخل مسقط وقد تُضاف رسوم تُؤكَّد في المحادثة.",
+          "لأن المشروبات والمخبوزات الطازجة تُحضَّر عند الطلب، يُقبل الإرجاع فقط إذا كان الصنف غير صحيح أو دون الجودة الموعودة. تواصل مع المقهى عبر واتساب خلال ساعتين من الاستلام أو التوصيل.",
+          "تظهر الأسعار بالريال العُماني بثلاث خانات عشرية. قد يحدّث المقهى التوفر خلال ساعات العمل."
+        ]
+      }
+    },
+    "privacy": {
+      "title": {
+        "en": "Privacy Policy",
+        "ar": "سياسة الخصوصية"
+      },
+      "body": {
+        "en": [
+          "This concept demo does not create accounts or store orders on a server. Cart contents stay in your browser for the current visit.",
+          "When you send an order or a catering enquiry, WhatsApp receives the message you choose to send, including item names, quantities, fulfillment choice, and any note you type.",
+          "The café would use that message only to prepare and fulfill the order. This demo does not process payments.",
+          "For a live site, the operator would publish a full privacy notice covering WhatsApp correspondence, delivery details, and any analytics in use."
+        ],
+        "ar": [
+          "لا ينشئ هذا العرض التجريبي حسابات ولا يخزّن الطلبات على خادم. تبقى محتويات السلة في متصفحك خلال الزيارة الحالية.",
+          "عند إرسال طلب أو استفسار تموين، يستلم واتساب الرسالة التي تختار إرسالها، بما في ذلك أسماء الأصناف والكميات وطريقة الاستلام وأي ملاحظة تكتبها.",
+          "سيستخدم المقهى هذه الرسالة فقط لتحضير الطلب وتنفيذه. لا يعالج هذا العرض المدفوعات.",
+          "في موقع فعلي، ينشر المشغّل إشعار خصوصية كاملاً يغطي مراسلات واتساب وتفاصيل التوصيل وأي أدوات تحليل مستخدمة."
+        ]
+      }
+    }
+  }
+}
